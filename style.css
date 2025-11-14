@@ -1,0 +1,197 @@
+/* Reset Default Styles*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Set Page Font & Background*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f3f3;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Layout For The Main Container */
+.container {
+    display: flex;
+    background: white;
+    width: 600px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Result Section Layout */
+.result-section {
+    flex: 1; /* takes half of the container */
+    padding: 30px;
+    text-align: center;
+}
+
+/* Title: "Your Result" */
+.result-section h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    opacity: 0.7;
+}
+
+/* Score Circle */
+.score-circle {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin: 0 auto 20px; /* centers the circle */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.score-circle .score {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.total {
+    opacity: 0.7;
+    margin-top: -5px;
+}
+
+/* Subtitle: "Great"*/
+.result-section h3 {
+    font-size: 24px;
+    margin: 20px 0 10px;
+}
+
+/* Paragraph under "Great" */
+.result-section p {
+    font-size: 14px;
+    opacity: 0.8;
+    line-height: 1.4;
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Left Panel Background Gradient */
+.result-section {
+    background: linear-gradient(to bottom, hsl(252, 94%, 67%), hsl(241, 81%, 54%));
+    color: white;
+    border-radius: 20px;
+}
+
+/* Make "Your Result" text softer */
+.result-section h2 {
+    color: hsl(241, 100%, 89%);
+}
+
+/* Score Circle Gradient */
+.score-circle {
+    background: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+}
+
+.score-circle .score {
+    color: white; /* the big number stays white */
+}
+
+.total {
+    color: hsl(241, 100%, 89%); /* the "of 100" text becomes lighter*/
+}
+
+.result-section h3 {
+    color: white; /* the "Great" text*/
+}
+
+.result-section p {
+    color: hsl(241, 100%, 89%); /* paragraph under "Great" - soft white */
+}
+
+/* Summary section layout */
+.summary-section {
+    flex: 1; /* takes the other half of the container */
+    padding: 30px;
+}
+
+/* Summary heading*/
+.summary-section h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* each summary item (Reaction, Memory, Verbal, Visual) */
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* the numeric result inside the item */
+.summary-item span {
+    color: hsl(224, 30%, 27%);
+    font-weight: 700;
+    opacity: 0.7;
+}
+
+/* Continue Button */
+.continue-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    background: hsl(224, 30%, 27%);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.continue-btn:hover {
+    background: hsl(224, 30%, 20%);
+}
+
+/* Reaction */
+.summary-item.reaction {
+    background: hsl(0, 100%, 95%);
+    color: hsl(0, 100%, 67%);
+}
+
+/* Memory */
+.summary-item.memory {
+    background: hsl(39, 100%, 95%);
+    color: hsl(39, 100%, 56%);
+}
+
+/* Verbal */
+.summary-item.verbal {
+    background: hsl(166, 100%, 95%);
+    color: hsl(166, 100%, 37%);
+}
+
+/* Visual */
+.summary-item.visual {
+    background: hsl(234, 85%, 95%);
+    color: hsl(234, 85%, 45%);
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column; /* stack vertically */
+        width: 100%;
+        max-width: 375px;
+        border-radius: 0;
+    }
+
+    .result-section {
+        border-radius: 0 0 20px 20px; /* top has straight edges, bottom rounded */
+    }
+
+    .summary-section {
+        border-radius: 0;
+    }
+}
